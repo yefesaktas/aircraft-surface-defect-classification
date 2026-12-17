@@ -222,6 +222,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# dataset
+# dataset and models
 dataset/
 patches/
+outputs/models/
