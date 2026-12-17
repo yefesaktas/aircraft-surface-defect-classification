@@ -1,0 +1,232 @@
+{
+  "dataset": "dataset",
+  "classes": {
+    "0": "corrosion",
+    "1": "crack",
+    "2": "dent"
+  },
+  "splits": {
+    "train": {
+      "split": "train",
+      "image_count": 2541,
+      "label_count": 2541,
+      "duplicate_image_stems": [],
+      "missing_labels_count": 0,
+      "missing_labels_sample": [],
+      "orphan_labels_count": 0,
+      "orphan_labels_sample": [],
+      "corrupt_images_count": 0,
+      "corrupt_images_sample": [],
+      "image_sizes": {
+        "1024x1240": 2541
+      },
+      "image_modes": {
+        "RGB": 2541
+      },
+      "rf_marked_images": 2541,
+      "unique_source_ids": 847,
+      "source_id_multiplicity": {
+        "3": 847
+      },
+      "within_split_exact_image_duplicates": 0,
+      "sample_filenames": [
+        "000616_NewConstruction_jpg.rf.563a597c19a25b006bb74a912f124cde.jpg",
+        "000616_NewConstruction_jpg.rf.6a32c22ce513e34cff6b2d4be7c7692d.jpg",
+        "000616_NewConstruction_jpg.rf.f8a9129a0f1e40adc1805e47cadef311.jpg"
+      ],
+      "empty_labels_count": 54,
+      "empty_labels_sample": [
+        "20220424_140515_025_jpg.rf.3e993e16e67d86b9226a897fd2dabbb4.txt",
+        "20220424_140515_025_jpg.rf.8a6162c6646fa26949662615015df89c.txt",
+        "20220424_140515_025_jpg.rf.ee037aa4747115233cb9254ff5c6d529.txt",
+        "20220424_140525_006_jpg.rf.1a347f0674cafd7d5388f3f94da50791.txt",
+        "20220424_140525_011_jpg.rf.5f89ef550e94e6e0f56765dd82d33a7a.txt"
+      ],
+      "total_annotations": 3461,
+      "format_counts": {
+        "bbox": 3461
+      },
+      "class_distribution": {
+        "0:corrosion": 409,
+        "1:crack": 1204,
+        "2:dent": 1848
+      },
+      "unexpected_classes": {},
+      "objects_per_image_dist": {
+        "0": 54,
+        "1": 1793,
+        "2": 516,
+        "3": 120,
+        "4": 31,
+        "5": 15,
+        "6": 8,
+        "7": 3,
+        "8": 1
+      },
+      "multiclass_images": 174,
+      "out_of_range_coords": 0,
+      "degenerate_boxes": 0,
+      "border_overflow_boxes": 0,
+      "duplicate_annotation_lines": 0,
+      "malformed_samples": []
+    },
+    "valid": {
+      "split": "valid",
+      "image_count": 184,
+      "label_count": 184,
+      "duplicate_image_stems": [],
+      "missing_labels_count": 0,
+      "missing_labels_sample": [],
+      "orphan_labels_count": 0,
+      "orphan_labels_sample": [],
+      "corrupt_images_count": 0,
+      "corrupt_images_sample": [],
+      "image_sizes": {
+        "1024x1240": 184
+      },
+      "image_modes": {
+        "RGB": 184
+      },
+      "rf_marked_images": 184,
+      "unique_source_ids": 184,
+      "source_id_multiplicity": {
+        "1": 184
+      },
+      "within_split_exact_image_duplicates": 0,
+      "sample_filenames": [
+        "hunter_00001_jpg.rf.9782dcda3b69c4dca1c26af99e94d752.jpg",
+        "hunter_00002_jpg.rf.91808a291d2022cebc5ec8470c5b9524.jpg",
+        "hunter_00005_jpg.rf.cb909c2bcb2539e14457cd0e7df83c68.jpg"
+      ],
+      "empty_labels_count": 0,
+      "empty_labels_sample": [],
+      "total_annotations": 422,
+      "format_counts": {
+        "bbox": 422
+      },
+      "class_distribution": {
+        "0:corrosion": 125,
+        "1:crack": 57,
+        "2:dent": 240
+      },
+      "unexpected_classes": {},
+      "objects_per_image_dist": {
+        "1": 75,
+        "2": 53,
+        "3": 20,
+        "4": 22,
+        "5": 9,
+        "6": 1,
+        "7": 2,
+        "11": 1,
+        "17": 1
+      },
+      "multiclass_images": 48,
+      "out_of_range_coords": 0,
+      "degenerate_boxes": 0,
+      "border_overflow_boxes": 0,
+      "duplicate_annotation_lines": 0,
+      "malformed_samples": []
+    },
+    "test": {
+      "split": "test",
+      "image_count": 181,
+      "label_count": 181,
+      "duplicate_image_stems": [],
+      "missing_labels_count": 0,
+      "missing_labels_sample": [],
+      "orphan_labels_count": 0,
+      "orphan_labels_sample": [],
+      "corrupt_images_count": 0,
+      "corrupt_images_sample": [],
+      "image_sizes": {
+        "1024x1240": 181
+      },
+      "image_modes": {
+        "RGB": 181
+      },
+      "rf_marked_images": 181,
+      "unique_source_ids": 173,
+      "source_id_multiplicity": {
+        "1": 170,
+        "3": 1,
+        "4": 2
+      },
+      "within_split_exact_image_duplicates": 2,
+      "sample_filenames": [
+        "-2_jpg.rf.0c239615f4fee0fdaa1e5f716020329c.jpg",
+        "-2_jpg.rf.4471559c5cb1e4bf712d613c136c387a.jpg",
+        "-2_jpg.rf.56ee7d034ba490919b33488834f870c2.jpg"
+      ],
+      "empty_labels_count": 12,
+      "empty_labels_sample": [
+        "-4_jpg.rf.2f106c37c1ffdbf8c42dfe8a02eeae12.txt",
+        "IMG_20220521_143401_jpg.rf.232da2843faebed827871ade2058f6ff.txt",
+        "LINE_ALBUM_220324_108_jpg.rf.81fffaf2105445dcae7c5e2899dd06fa.txt",
+        "LINE_ALBUM_220324_109_jpg.rf.802bd8df4cdd1d0d540f4f912dabe04d.txt",
+        "LINE_ALBUM_220324_122_jpg.rf.b838fd4038968aece497c5ae23015795.txt"
+      ],
+      "total_annotations": 358,
+      "format_counts": {
+        "bbox": 358
+      },
+      "class_distribution": {
+        "0:corrosion": 212,
+        "1:crack": 82,
+        "2:dent": 64
+      },
+      "unexpected_classes": {},
+      "objects_per_image_dist": {
+        "0": 12,
+        "1": 102,
+        "2": 30,
+        "3": 16,
+        "4": 9,
+        "5": 2,
+        "6": 3,
+        "7": 2,
+        "9": 1,
+        "10": 1,
+        "16": 1,
+        "17": 1,
+        "18": 1
+      },
+      "multiclass_images": 13,
+      "out_of_range_coords": 0,
+      "degenerate_boxes": 0,
+      "border_overflow_boxes": 0,
+      "duplicate_annotation_lines": 0,
+      "malformed_samples": []
+    }
+  },
+  "leakage": {
+    "source_id_overlaps": {
+      "train_vs_valid": {
+        "count": 0,
+        "sample": []
+      },
+      "train_vs_test": {
+        "count": 0,
+        "sample": []
+      },
+      "valid_vs_test": {
+        "count": 0,
+        "sample": []
+      }
+    },
+    "sha256_overlaps": {
+      "train_vs_valid": {
+        "count": 0,
+        "sample": []
+      },
+      "train_vs_test": {
+        "count": 0,
+        "sample": []
+      },
+      "valid_vs_test": {
+        "count": 0,
+        "sample": []
+      }
+    }
+  }
+}
